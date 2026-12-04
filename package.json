@@ -1,0 +1,41 @@
+{
+  "$schema": "https://www.schemastore.org/package.json",
+  "name": "@ajr-uribe/bdk",
+  "version": "0.1.0",
+  "description": "Command-line toolkit for Minecraft Bedrock Add-on developers.",
+  "type": "module",
+  "bin": {
+    "bdk": "./dist/bdk.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "node scripts/esbuild.js",
+    "check": "tsc --noEmit",
+    "prepublishOnly": "pnpm run build"
+  },
+  "keywords": ["minecraft", "bedrock", "add-ons", "cli", "bdk"],
+  "author": "ajr-uribe",
+  "license": "MIT",
+  "funding": {
+    "type": "Ko-Fi",
+    "url": "https://ko-fi.com/ajr_uribe"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajr-uribe/bdk.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  },
+  "bugs": {
+    "url": "https://github.com/ajr-uribe/bdk/issues"
+  }
+}
